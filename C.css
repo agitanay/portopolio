@@ -1,0 +1,102 @@
+/* ===== RESET ===== */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* ===== LOGIN ===== */
+.login-body {
+  height: 100vh;
+  background: #ffe6ec;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-container {
+  background: #fff3e0;
+  padding: 40px;
+  border-radius: 20px;
+  width: 300px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.login-container input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 10px;
+  border: none;
+}
+
+.login-container button {
+  width: 100%;
+  padding: 10px;
+  background: #f4a6b8;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+#error {
+  color: red;
+  margin-top: 10px;
+}
+
+/* ===== DASHBOARD ===== */
+.dashboard-body {
+  background: #ffd1dc;
+}
+
+header {
+  background: #ff9bb3;
+  padding: 20px;
+  text-align: center;
+  position: sticky;
+  top: 0;
+}
+
+.portfolio {
+  padding: 30px;
+}
+
+/* ===== CARD PORTFOLIO ===== */
+.card {
+  background: white;
+  margin: 20px auto;
+  padding: 30px;
+  max-width: 600px;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  font-size: 18px;
+  text-align: center;
+}
+
+/* FOTO BULAT */
+.card img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+  border: 4px solid #ff9bb3;
+  transition: 0.3s;
+}
+
+/* JUDUL */
+.card h3 {
+  margin: 10px 0 5px;
+  color: #ff5c8a;
+}
+
+/* DESKRIPSI */
+.card p {
+  font-size: 14px;
+  color: #555;
+}
+
+/* HOVER EFFECT */
+.card:hover img {
+  transform: scale(1.1);
+}
